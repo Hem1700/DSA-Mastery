@@ -26,7 +26,10 @@ from typing import Tuple, List
 
 def find_max_and_min(nums: List[int]) -> Tuple[int, int]:
     # Your code here
-    pass
+    nums = sorted(nums)
+    min_val = nums[0]
+    max_val = nums[-1]
+    return (min_val, max_val)
 
 
 if __name__ == "__main__":
