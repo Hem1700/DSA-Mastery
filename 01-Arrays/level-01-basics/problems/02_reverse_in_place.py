@@ -23,8 +23,13 @@ from typing import List
 
 
 def reverse_in_place(nums: List[int]) -> None:
+    left = 0
+    right = len(nums) - 1
+    while left < right:
+        nums[left], nums[right] = nums[right], nums[left]
+        left += 1
+        right -= 1
     # Your code here (modify nums in place)
-    pass
 
 
 if __name__ == "__main__":
