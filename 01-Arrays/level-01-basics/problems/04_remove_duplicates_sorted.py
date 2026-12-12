@@ -28,9 +28,12 @@ from typing import List
 
 
 def remove_duplicates(nums: List[int]) -> int:
-    # Your code here
-    pass
-
+    writer = 0
+    for reader in range(1, len(nums)):
+        if nums[reader] != nums[writer]:
+            writer += 1
+            nums[writer] = nums[reader]
+    return writer + 1 if nums else 0
 
 if __name__ == "__main__":
     a = [1, 1, 2, 3, 3, 4]

@@ -26,8 +26,11 @@ from typing import List
 
 
 def is_sorted(nums: List[int]) -> bool:
-    # Your code here
-    pass
+    for i in range(len(nums) - 1):
+        if nums[i] > nums[i + 1]:
+            return False
+    return True
+
 
 
 if __name__ == "__main__":

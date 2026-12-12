@@ -30,8 +30,6 @@ def reverse_in_place(nums: List[int]) -> None:
         left += 1
         right -= 1
     # Your code here (modify nums in place)
-
-
 if __name__ == "__main__":
     a = [1, 2, 3, 4, 5]
     reverse_in_place(a)
