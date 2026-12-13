@@ -31,10 +31,23 @@ from typing import List
 
 
 def rotate(nums: List[int], k: int) -> None:
-    # Your code here (modify nums in place)
-    pass
-
-
+    n = len(nums)
+    # for O(1) reverse the array ?? 
+    # need mod so that we don't run out of bounds
+    k = k % n
+    l , r = 0 , n-1
+    while l<r:
+        nums[l] , nums [r] = nums[r] , nums[l]
+        l , r = l+1 , r-1
+    l , r = 0 , k-1
+    while l<r:
+        nums[l] , nums [r] = nums[r] , nums[l]
+        l , r = l+1 , r-1
+    l , r = k , n-1
+    while l<r:
+        nums[l] , nums [r] = nums[r] , nums[l]
+        l , r = l+1 , r-1
+        
 if __name__ == "__main__":
     a = [1, 2, 3, 4, 5, 6, 7]
     rotate(a, 3)
