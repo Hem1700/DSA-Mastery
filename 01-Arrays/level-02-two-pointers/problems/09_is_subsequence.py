@@ -2,6 +2,7 @@
 Problem: Is Subsequence
 Difficulty: Easy
 Pattern: Two pointers on two arrays/strings
+LeetCode: https://leetcode.com/problems/is-subsequence/
 
 Given strings s and t, return True if s is a SUBSEQUENCE of t.
 A subsequence is formed by deleting zero or more characters from t without

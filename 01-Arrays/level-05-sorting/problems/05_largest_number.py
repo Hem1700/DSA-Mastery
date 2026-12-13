@@ -2,6 +2,7 @@
 Problem: Largest Number
 Difficulty: Medium
 Pattern: Custom comparator
+LeetCode: https://leetcode.com/problems/largest-number/
 
 Given a list of non-negative integers, arrange them such that they form the
 LARGEST possible integer (as a string).

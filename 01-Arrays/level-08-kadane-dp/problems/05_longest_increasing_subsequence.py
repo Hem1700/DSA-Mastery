@@ -2,6 +2,7 @@
 Problem: Longest Increasing Subsequence (LIS)
 Difficulty: Medium
 Pattern: O(n^2) DP, OR O(n log n) patience sorting
+LeetCode: https://leetcode.com/problems/longest-increasing-subsequence/
 
 Given an integer array nums, return the length of the longest STRICTLY
 INCREASING SUBSEQUENCE. A subsequence is NOT necessarily contiguous.

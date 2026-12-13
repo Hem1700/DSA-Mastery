@@ -2,6 +2,7 @@
 Problem: Max Consecutive Ones
 Difficulty: Easy
 Pattern: Running counter (trivial sliding window)
+LeetCode: https://leetcode.com/problems/max-consecutive-ones/
 
 Return the maximum number of CONSECUTIVE 1s in a binary array.
 

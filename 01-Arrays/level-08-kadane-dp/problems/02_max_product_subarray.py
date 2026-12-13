@@ -2,6 +2,7 @@
 Problem: Maximum Product Subarray
 Difficulty: Medium
 Pattern: Kadane with sign tracking (two running states)
+LeetCode: https://leetcode.com/problems/maximum-product-subarray/
 
 Find the contiguous subarray with the LARGEST product. Return the product.
 

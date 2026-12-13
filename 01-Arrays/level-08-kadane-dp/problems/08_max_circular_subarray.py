@@ -2,6 +2,7 @@
 Problem: Maximum Sum Circular Subarray
 Difficulty: Medium
 Pattern: Kadane twice (max AND min) + total-sum trick
+LeetCode: https://leetcode.com/problems/maximum-sum-circular-subarray/
 
 Given a CIRCULAR integer array (the next of nums[-1] is nums[0]), return the
 MAXIMUM possible sum of a non-empty subarray.

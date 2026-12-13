@@ -2,6 +2,7 @@
 Problem: Partition Equal Subset Sum
 Difficulty: Medium (deceptively; it's a subset-sum reduction)
 Pattern: 0/1 knapsack DP on a boolean array
+LeetCode: https://leetcode.com/problems/partition-equal-subset-sum/
 
 Given a non-empty array of positive integers, return True iff you can partition
 the array into TWO subsets with EQUAL sum.

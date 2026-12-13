@@ -2,6 +2,7 @@
 Problem: Valid Perfect Square
 Difficulty: Easy
 Pattern: Binary search on the answer
+LeetCode: https://leetcode.com/problems/valid-perfect-square/
 
 Given a positive integer num, return True if num is a PERFECT SQUARE
 (i.e., sqrt(num) is an integer). Don't use any built-in sqrt.

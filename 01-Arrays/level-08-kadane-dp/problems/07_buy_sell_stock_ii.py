@@ -2,6 +2,7 @@
 Problem: Best Time to Buy and Sell Stock II
 Difficulty: Medium (really Easy with the right insight)
 Pattern: Greedy — sum of all positive deltas
+LeetCode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
 
 Same setup, but now you can make AS MANY transactions as you want.
 You must sell before you buy again (no overlapping positions).

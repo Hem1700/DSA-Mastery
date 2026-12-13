@@ -2,6 +2,7 @@
 Problem: Group Anagrams
 Difficulty: Medium
 Pattern: Hashmap with a canonical key
+LeetCode: https://leetcode.com/problems/group-anagrams/
 
 Given a list of strings, group the anagrams together.
 

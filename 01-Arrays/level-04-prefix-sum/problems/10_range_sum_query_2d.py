@@ -2,6 +2,7 @@
 Problem: Range Sum Query 2D - Immutable
 Difficulty: Medium
 Pattern: 2D prefix sum (inclusion-exclusion)
+LeetCode: https://leetcode.com/problems/range-sum-query-2d-immutable/
 
 Implement a class NumMatrix that:
     - Is initialized with an m x n integer matrix.

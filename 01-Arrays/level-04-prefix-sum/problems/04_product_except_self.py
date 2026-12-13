@@ -2,6 +2,7 @@
 Problem: Product of Array Except Self
 Difficulty: Medium
 Pattern: Prefix / suffix product
+LeetCode: https://leetcode.com/problems/product-of-array-except-self/
 
 Given an integer array nums, return an array answer such that answer[i]
 equals the product of ALL the elements of nums EXCEPT nums[i].

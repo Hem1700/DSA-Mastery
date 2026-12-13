@@ -2,6 +2,7 @@
 Problem: Reverse Array In-Place
 Difficulty: Easy
 Pattern: Two pointers (opposite ends)
+LeetCode: https://leetcode.com/problems/reverse-string/
 
 Reverse an array in-place. Do NOT allocate a second array.
 Modify the input array directly; return nothing (or return the same array).

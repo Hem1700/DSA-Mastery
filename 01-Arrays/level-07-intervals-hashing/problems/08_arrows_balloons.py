@@ -2,6 +2,7 @@
 Problem: Minimum Number of Arrows to Burst Balloons
 Difficulty: Medium
 Pattern: Sort + greedy sweep
+LeetCode: https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
 
 Balloons are represented as pairs [xstart, xend] on a 1D x-axis. An arrow
 shot straight up at coordinate x bursts every balloon where xstart <= x <= xend.

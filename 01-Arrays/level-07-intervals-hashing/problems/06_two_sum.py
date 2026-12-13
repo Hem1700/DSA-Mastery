@@ -2,6 +2,7 @@
 Problem: Two Sum
 Difficulty: Easy (but the canonical hashmap problem — know it cold)
 Pattern: Hashmap complement lookup
+LeetCode: https://leetcode.com/problems/two-sum/
 
 Given an unsorted integer array nums and a target, return the INDICES of
 the two numbers that add up to target. Exactly one solution exists; you may

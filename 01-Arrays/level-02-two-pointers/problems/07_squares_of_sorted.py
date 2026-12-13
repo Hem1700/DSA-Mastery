@@ -2,6 +2,7 @@
 Problem: Squares of a Sorted Array
 Difficulty: Easy (but the O(n) solution is non-obvious)
 Pattern: Two pointers from opposite ends, filling result from the back
+LeetCode: https://leetcode.com/problems/squares-of-a-sorted-array/
 
 Given a sorted-ascending array (may contain negatives), return a NEW array
 of the SQUARES of each number, also sorted ascending. O(n) required.

@@ -2,6 +2,7 @@
 Problem: Search a 2D Matrix II
 Difficulty: Medium
 Pattern: Staircase search (start from top-right)
+LeetCode: https://leetcode.com/problems/search-a-2d-matrix-ii/
 
 Given an m x n matrix where:
     - Each row is sorted ascending left to right.

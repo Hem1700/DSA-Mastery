@@ -2,6 +2,7 @@
 Problem: Longest Substring with At Most K Distinct Characters
 Difficulty: Medium
 Pattern: Variable sliding window + hashmap
+LeetCode: https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/
 
 Given a string s and integer k, return the length of the longest substring
 that contains AT MOST K distinct characters.

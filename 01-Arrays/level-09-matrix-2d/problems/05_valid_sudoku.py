@@ -2,6 +2,7 @@
 Problem: Valid Sudoku
 Difficulty: Medium
 Pattern: Three sets (row, col, box) with a clever box index
+LeetCode: https://leetcode.com/problems/valid-sudoku/
 
 Determine if a 9x9 Sudoku board is valid. Each row, each column, and each
 of the 9 3x3 sub-boxes must contain the digits 1-9 WITHOUT repetition.

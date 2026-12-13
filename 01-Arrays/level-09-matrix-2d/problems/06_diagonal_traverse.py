@@ -2,6 +2,7 @@
 Problem: Diagonal Traverse
 Difficulty: Medium
 Pattern: Anti-diagonal iteration (i + j is constant)
+LeetCode: https://leetcode.com/problems/diagonal-traverse/
 
 Given an m x n matrix, return its elements in ZIG-ZAG diagonal order:
 - Up-right along diagonal 0, then

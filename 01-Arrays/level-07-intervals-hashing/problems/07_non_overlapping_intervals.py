@@ -2,6 +2,7 @@
 Problem: Non-Overlapping Intervals
 Difficulty: Medium
 Pattern: Sort by END + greedy
+LeetCode: https://leetcode.com/problems/non-overlapping-intervals/
 
 Given intervals, return the MINIMUM number you need to remove so that the
 remaining intervals are non-overlapping. (Touching at an endpoint is OK.)

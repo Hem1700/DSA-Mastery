@@ -2,6 +2,7 @@
 Problem: Sort Colors (Dutch National Flag)
 Difficulty: Medium
 Pattern: Three-way partition
+LeetCode: https://leetcode.com/problems/sort-colors/
 
 Given an array of 0s, 1s, and 2s, sort it IN-PLACE in one pass, O(1) extra space.
 Do NOT use library sort.

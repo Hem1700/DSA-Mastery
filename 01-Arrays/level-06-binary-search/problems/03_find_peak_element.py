@@ -2,6 +2,7 @@
 Problem: Find Peak Element
 Difficulty: Medium
 Pattern: Binary search on unsorted input
+LeetCode: https://leetcode.com/problems/find-peak-element/
 
 A peak is an index i where nums[i] > nums[i-1] AND nums[i] > nums[i+1]
 (treat out-of-bounds as -inf). Return the index of ANY peak. O(log n).

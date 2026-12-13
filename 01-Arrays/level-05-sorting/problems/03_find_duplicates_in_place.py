@@ -2,6 +2,7 @@
 Problem: Find All Duplicates in Array
 Difficulty: Medium
 Pattern: Index marking (negation)
+LeetCode: https://leetcode.com/problems/find-all-duplicates-in-an-array/
 
 Given an integer array nums of length n where all nums[i] are in [1, n],
 return all elements that appear TWICE.

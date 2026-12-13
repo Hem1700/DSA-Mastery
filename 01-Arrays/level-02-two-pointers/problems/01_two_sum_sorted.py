@@ -2,6 +2,7 @@
 Problem: Two Sum II - Sorted Array
 Difficulty: Easy-Medium
 Pattern: Two pointers (opposite ends)
+LeetCode: https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
 
 Given a 1-indexed sorted array of integers and a target, return the
 1-based indices [i, j] of two numbers that sum to target. i < j.

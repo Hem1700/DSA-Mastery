@@ -2,6 +2,7 @@
 Problem: Find First and Last Position of Element in Sorted Array
 Difficulty: Medium
 Pattern: Boundary binary search (lower_bound / upper_bound)
+LeetCode: https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
 
 Given a sorted array of integers and a target, return [first, last] indices
 of target. Return [-1, -1] if not found. O(log n).

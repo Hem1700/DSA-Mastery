@@ -2,6 +2,7 @@
 Problem: Largest Rectangle in Histogram
 Difficulty: Hard
 Pattern: Monotonic stack  (the pattern that unlocks a whole family)
+LeetCode: https://leetcode.com/problems/largest-rectangle-in-histogram/
 
 Given a histogram (array of non-negative bar heights of width 1), return the
 area of the largest rectangle you can carve out.

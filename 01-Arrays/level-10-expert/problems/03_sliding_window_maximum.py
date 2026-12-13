@@ -2,6 +2,7 @@
 Problem: Sliding Window Maximum
 Difficulty: Hard
 Pattern: Monotonic deque
+LeetCode: https://leetcode.com/problems/sliding-window-maximum/
 
 Given an array and a window size k, return an array where the i-th element
 is the max of nums[i..i+k-1]. Must run in O(n).

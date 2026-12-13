@@ -2,6 +2,7 @@
 Problem: Insert Interval
 Difficulty: Medium
 Pattern: Three-phase interval scan
+LeetCode: https://leetcode.com/problems/insert-interval/
 
 You are given a list of non-overlapping intervals sorted by start, and a
 new interval. Insert the new interval, merging if necessary; return the

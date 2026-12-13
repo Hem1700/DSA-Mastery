@@ -2,6 +2,7 @@
 Problem: Max Consecutive Ones III
 Difficulty: Medium
 Pattern: Variable sliding window + invariant counter
+LeetCode: https://leetcode.com/problems/max-consecutive-ones-iii/
 
 Given a binary array and integer k, return the maximum number of consecutive
 1s if you can flip at most k zeros to 1s.

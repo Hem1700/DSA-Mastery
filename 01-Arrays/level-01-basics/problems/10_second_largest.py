@@ -2,6 +2,7 @@
 Problem: Second Largest Distinct Element
 Difficulty: Easy (but watch the edge cases)
 Pattern: Single-pass with two running variables
+LeetCode: https://leetcode.com/problems/third-maximum-number/
 
 Return the SECOND LARGEST DISTINCT element in the array.
 If no such element exists (all equal, or length < 2), return -1.

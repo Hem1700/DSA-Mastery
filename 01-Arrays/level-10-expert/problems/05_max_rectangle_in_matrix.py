@@ -2,6 +2,7 @@
 Problem: Maximal Rectangle
 Difficulty: Hard
 Pattern: Row-by-row reduction to Largest Rectangle in Histogram
+LeetCode: https://leetcode.com/problems/maximal-rectangle/
 
 Given a 2D binary matrix (entries '0' or '1'), find the largest rectangle
 containing only 1s and return its area.

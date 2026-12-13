@@ -2,6 +2,7 @@
 Problem: Check if Array is Sorted (Non-Decreasing)
 Difficulty: Easy
 Pattern: Pairwise comparison
+LeetCode: https://leetcode.com/problems/monotonic-array/
 
 Return True if the array is sorted in non-decreasing order
 (i.e., for all i, nums[i] <= nums[i+1]), else False.

@@ -2,6 +2,7 @@
 Problem: Capacity to Ship Packages Within D Days
 Difficulty: Medium
 Pattern: Binary search on the answer  (classic variant worth memorizing)
+LeetCode: https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/
 
 A conveyor belt has packages with weights nums[i]. You must ship them in
 order within D days. Each day's shipment weight cannot exceed the ship's

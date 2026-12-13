@@ -2,6 +2,7 @@
 Problem: Find Minimum in Rotated Sorted Array
 Difficulty: Medium
 Pattern: Binary search on a pivot
+LeetCode: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
 
 A sorted-ascending array of UNIQUE values is rotated at an unknown pivot.
 Return the minimum element. O(log n).

@@ -2,6 +2,7 @@
 Problem: Subarray Sum Equals K
 Difficulty: Medium
 Pattern: Prefix sum + hashmap  (the crown jewel of this level)
+LeetCode: https://leetcode.com/problems/subarray-sum-equals-k/
 
 Given an array of integers (may be negative!) and an integer k, return the
 total number of CONTIGUOUS subarrays whose sum equals k.

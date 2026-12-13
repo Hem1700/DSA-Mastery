@@ -2,6 +2,7 @@
 Problem: Candy
 Difficulty: Hard
 Pattern: Two-pass greedy (left-to-right, then right-to-left)
+LeetCode: https://leetcode.com/problems/candy/
 
 Children stand in a line; each has a rating. You distribute candies so that:
     1. Each child gets at least 1 candy.

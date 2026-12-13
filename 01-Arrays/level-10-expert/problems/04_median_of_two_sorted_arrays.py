@@ -2,6 +2,7 @@
 Problem: Median of Two Sorted Arrays
 Difficulty: Hard
 Pattern: Binary search on the partition
+LeetCode: https://leetcode.com/problems/median-of-two-sorted-arrays/
 
 Given two sorted arrays nums1 and nums2 of sizes m and n, return the median
 of the combined sorted array. Required time: O(log(min(m, n))).

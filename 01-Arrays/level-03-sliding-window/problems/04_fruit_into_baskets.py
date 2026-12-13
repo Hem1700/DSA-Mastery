@@ -2,6 +2,7 @@
 Problem: Fruit Into Baskets
 Difficulty: Medium
 Pattern: Longest subarray with at most K distinct values (K=2)
+LeetCode: https://leetcode.com/problems/fruit-into-baskets/
 
 You have an array fruits where fruits[i] is the type of fruit at tree i.
 You have 2 baskets, each holding ONE type of fruit, unlimited quantity.

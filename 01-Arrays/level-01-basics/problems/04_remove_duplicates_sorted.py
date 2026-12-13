@@ -2,6 +2,7 @@
 Problem: Remove Duplicates from Sorted Array
 Difficulty: Easy
 Pattern: Two pointers (slow/fast)
+LeetCode: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 
 Given a sorted array nums, remove duplicates IN-PLACE so that each element
 appears only once. Return the new length k. The first k elements of nums

@@ -2,6 +2,7 @@
 Problem: Set Matrix Zeroes
 Difficulty: Medium
 Pattern: In-place marker (reuse first row/col as flags)
+LeetCode: https://leetcode.com/problems/set-matrix-zeroes/
 
 Given an m x n matrix, if an element is 0, set its entire ROW and COLUMN to 0.
 Modify in place. O(1) extra space is possible.

@@ -2,6 +2,7 @@
 Problem: Longest Consecutive Sequence
 Difficulty: Medium (feels hard the first time)
 Pattern: HashSet + start-of-run trick
+LeetCode: https://leetcode.com/problems/longest-consecutive-sequence/
 
 Given an unsorted array of integers, return the length of the longest
 consecutive elements sequence. O(n) required.

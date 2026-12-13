@@ -2,6 +2,7 @@
 Problem: Wiggle Sort
 Difficulty: Medium
 Pattern: Greedy swap (no full sort needed)
+LeetCode: https://leetcode.com/problems/wiggle-sort-ii/
 
 Reorder nums so that nums[0] <= nums[1] >= nums[2] <= nums[3] >= nums[4] ...
 Multiple valid answers exist. In-place.

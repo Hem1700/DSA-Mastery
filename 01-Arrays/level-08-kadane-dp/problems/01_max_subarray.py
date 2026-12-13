@@ -2,6 +2,7 @@
 Problem: Maximum Subarray (Kadane's Algorithm)
 Difficulty: Medium (but canonical)
 Pattern: Kadane's — "extend or restart"
+LeetCode: https://leetcode.com/problems/maximum-subarray/
 
 Find the contiguous subarray with the largest sum. Return its sum.
 

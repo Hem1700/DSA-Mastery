@@ -2,6 +2,7 @@
 Problem: Subarray Sums Divisible by K
 Difficulty: Medium
 Pattern: Prefix sum modulo K + counting hashmap
+LeetCode: https://leetcode.com/problems/subarray-sums-divisible-by-k/
 
 Return the NUMBER of contiguous non-empty subarrays whose sum is divisible by k.
 

@@ -2,6 +2,7 @@
 Problem: Subarray Product Less Than K
 Difficulty: Medium
 Pattern: Variable sliding window + "count subarrays ending at right"
+LeetCode: https://leetcode.com/problems/subarray-product-less-than-k/
 
 Given an array of positive integers and an integer k, return the NUMBER of
 contiguous subarrays whose PRODUCT is strictly less than k.

@@ -2,6 +2,7 @@
 Problem: Search in Rotated Sorted Array
 Difficulty: Medium
 Pattern: Modified binary search (find the sorted half)
+LeetCode: https://leetcode.com/problems/search-in-rotated-sorted-array/
 
 A sorted-ascending array of distinct integers is rotated at some unknown pivot
 (e.g. [0,1,2,4,5,6,7] -> [4,5,6,7,0,1,2]). Given the rotated array and a target,

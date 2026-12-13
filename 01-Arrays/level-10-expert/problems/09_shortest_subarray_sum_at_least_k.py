@@ -2,6 +2,7 @@
 Problem: Shortest Subarray with Sum At Least K
 Difficulty: Hard
 Pattern: Monotonic deque on prefix sums  (deals with NEGATIVE numbers — sliding window fails)
+LeetCode: https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/
 
 Given an integer array (may contain NEGATIVES) and an integer k, return the
 length of the SHORTEST non-empty contiguous subarray with sum >= k. Return -1

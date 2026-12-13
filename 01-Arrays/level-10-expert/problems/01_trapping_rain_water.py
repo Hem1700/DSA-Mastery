@@ -2,6 +2,7 @@
 Problem: Trapping Rain Water
 Difficulty: Hard
 Pattern: Two pointers + "max so far from each side"
+LeetCode: https://leetcode.com/problems/trapping-rain-water/
 
 Given n non-negative integers representing an elevation map (bars of width 1),
 compute how much water can be trapped after it rains.

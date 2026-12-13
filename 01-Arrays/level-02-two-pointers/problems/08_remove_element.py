@@ -2,6 +2,7 @@
 Problem: Remove Element
 Difficulty: Easy
 Pattern: Two pointers (slow/fast, in-place filter)
+LeetCode: https://leetcode.com/problems/remove-element/
 
 Given an array nums and a value val, remove all occurrences of val IN-PLACE.
 Return the new length k. The first k elements of nums should hold the kept

@@ -2,6 +2,7 @@
 Problem: Russian Doll Envelopes
 Difficulty: Hard
 Pattern: 2D sort trick + LIS
+LeetCode: https://leetcode.com/problems/russian-doll-envelopes/
 
 You have envelopes [w, h]. One fits inside another iff BOTH dimensions are
 STRICTLY smaller. Return the MAX number of envelopes you can nest Russian-doll style.

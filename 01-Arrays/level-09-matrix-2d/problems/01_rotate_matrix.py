@@ -2,6 +2,7 @@
 Problem: Rotate Image 90° Clockwise
 Difficulty: Medium
 Pattern: Transpose + reverse each row (or layer-by-layer)
+LeetCode: https://leetcode.com/problems/rotate-image/
 
 Rotate an n x n matrix by 90° clockwise, IN-PLACE.
 

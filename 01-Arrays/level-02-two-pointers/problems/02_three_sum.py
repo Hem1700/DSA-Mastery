@@ -2,6 +2,7 @@
 Problem: 3Sum
 Difficulty: Medium
 Pattern: Sort + fix one + two pointers
+LeetCode: https://leetcode.com/problems/3sum/
 
 Given an integer array nums, return all UNIQUE triplets [a, b, c] such that
 a + b + c == 0. No duplicate triplets.

@@ -2,6 +2,7 @@
 Problem: Find Max and Min
 Difficulty: Easy
 Pattern: Single-pass stateful iteration
+LeetCode: (no direct equivalent — pattern only)
 
 Given a non-empty array of integers, return a tuple (min_val, max_val)
 in a SINGLE pass through the array.

@@ -2,6 +2,7 @@
 Problem: 4Sum
 Difficulty: Medium
 Pattern: Sort + nested fix + two pointers  (generalization of 3Sum)
+LeetCode: https://leetcode.com/problems/4sum/
 
 Given an integer array nums and an integer target, return all UNIQUE
 quadruplets [a, b, c, d] such that a + b + c + d == target.

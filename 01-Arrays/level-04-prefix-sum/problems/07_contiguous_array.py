@@ -2,6 +2,7 @@
 Problem: Contiguous Array
 Difficulty: Medium
 Pattern: Prefix "balance" (+1/-1) + hashmap of first-seen index
+LeetCode: https://leetcode.com/problems/contiguous-array/
 
 Given a binary array, find the maximum length of a contiguous subarray with
 an EQUAL NUMBER of 0s and 1s.

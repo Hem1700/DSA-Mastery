@@ -2,6 +2,7 @@
 Problem: Running Sum of 1D Array
 Difficulty: Easy
 Pattern: Prefix sum (direct)
+LeetCode: https://leetcode.com/problems/running-sum-of-1d-array/
 
 Given an array nums, return an array where result[i] = sum(nums[0..i]).
 

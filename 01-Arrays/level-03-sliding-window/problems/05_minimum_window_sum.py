@@ -2,6 +2,7 @@
 Problem: Minimum Size Subarray Sum
 Difficulty: Medium
 Pattern: Variable sliding window (shrinking after valid)
+LeetCode: https://leetcode.com/problems/minimum-size-subarray-sum/
 
 Given an array of positive integers and a positive integer target, return
 the MINIMUM length of a contiguous subarray whose sum is >= target.

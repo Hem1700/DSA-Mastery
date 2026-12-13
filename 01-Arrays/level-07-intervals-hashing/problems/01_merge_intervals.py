@@ -2,6 +2,7 @@
 Problem: Merge Intervals
 Difficulty: Medium
 Pattern: Sort by start, then scan
+LeetCode: https://leetcode.com/problems/merge-intervals/
 
 Given intervals as pairs [start, end], merge all overlapping intervals and
 return the result. Two intervals [a, b] and [c, d] overlap iff c <= b

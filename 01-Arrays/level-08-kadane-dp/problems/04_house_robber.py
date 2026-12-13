@@ -2,6 +2,7 @@
 Problem: House Robber
 Difficulty: Medium
 Pattern: 1D DP (take-or-skip)
+LeetCode: https://leetcode.com/problems/house-robber/
 
 You're a robber. Each house has money nums[i]. You can't rob two adjacent
 houses. Return the maximum total you can rob.

@@ -2,6 +2,7 @@
 Problem: Binary Search
 Difficulty: Easy
 Pattern: Classic binary search
+LeetCode: https://leetcode.com/problems/binary-search/
 
 Given a sorted (ascending) array nums and a target, return its index.
 Return -1 if not found. O(log n) required.

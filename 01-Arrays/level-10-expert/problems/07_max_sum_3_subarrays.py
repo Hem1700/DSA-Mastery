@@ -2,6 +2,7 @@
 Problem: Maximum Sum of 3 Non-Overlapping Subarrays
 Difficulty: Hard
 Pattern: Prefix sum + "best window ending at i / starting at i" precomputation
+LeetCode: https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays/
 
 Given an integer array nums and an integer k, find the three NON-OVERLAPPING
 subarrays each of LENGTH K with the maximum total sum. Return the three

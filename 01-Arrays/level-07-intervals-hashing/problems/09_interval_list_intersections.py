@@ -2,6 +2,7 @@
 Problem: Interval List Intersections
 Difficulty: Medium
 Pattern: Two-pointer walk across two sorted interval lists
+LeetCode: https://leetcode.com/problems/interval-list-intersections/
 
 Given two lists of CLOSED, SORTED, PAIRWISE-DISJOINT intervals, return their
 intersection: every closed interval that appears in both.

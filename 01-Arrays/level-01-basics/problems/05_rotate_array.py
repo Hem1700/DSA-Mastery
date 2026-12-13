@@ -2,6 +2,7 @@
 Problem: Rotate Array
 Difficulty: Easy (but the O(1)-space solution is clever)
 Pattern: In-place manipulation via reversal
+LeetCode: https://leetcode.com/problems/rotate-array/
 
 Rotate the array to the RIGHT by k steps, in-place.
 

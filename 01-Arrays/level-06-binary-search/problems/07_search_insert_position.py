@@ -2,6 +2,7 @@
 Problem: Search Insert Position
 Difficulty: Easy
 Pattern: lower_bound (boundary binary search)
+LeetCode: https://leetcode.com/problems/search-insert-position/
 
 Given a sorted array of distinct integers and a target, return the index
 where target is (or should be inserted if absent). O(log n).

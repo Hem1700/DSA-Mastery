@@ -2,6 +2,7 @@
 Problem: Spiral Matrix
 Difficulty: Medium
 Pattern: Shrinking boundaries
+LeetCode: https://leetcode.com/problems/spiral-matrix/
 
 Given an m x n matrix, return all elements in spiral order (clockwise
 starting from top-left).

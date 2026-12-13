@@ -2,6 +2,7 @@
 Problem: Merge Sorted Array
 Difficulty: Easy (trickier than it looks)
 Pattern: Two pointers from the back
+LeetCode: https://leetcode.com/problems/merge-sorted-array/
 
 You have two sorted arrays nums1 and nums2.
 nums1 has size m+n: the first m slots are the real numbers, and the last n

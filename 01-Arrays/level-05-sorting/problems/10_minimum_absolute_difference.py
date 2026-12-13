@@ -2,6 +2,7 @@
 Problem: Minimum Absolute Difference
 Difficulty: Easy
 Pattern: Sort + scan adjacent pairs
+LeetCode: https://leetcode.com/problems/minimum-absolute-difference/
 
 Given an array of DISTINCT integers, return a list of all pairs [a, b] (with
 a < b) such that b - a equals the MINIMUM absolute difference of any two

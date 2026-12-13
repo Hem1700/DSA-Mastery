@@ -2,6 +2,7 @@
 Problem: Missing Number
 Difficulty: Easy
 Pattern: Math (Gauss sum) or XOR
+LeetCode: https://leetcode.com/problems/missing-number/
 
 Given an array containing n DISTINCT numbers from the range [0, n], return
 the one number in that range missing from the array.

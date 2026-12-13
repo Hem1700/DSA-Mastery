@@ -2,6 +2,7 @@
 Problem: Coin Change
 Difficulty: Medium
 Pattern: Unbounded knapsack / bottom-up DP
+LeetCode: https://leetcode.com/problems/coin-change/
 
 Given an array of coin denominations and a target amount, return the MINIMUM
 number of coins needed to make that amount. Return -1 if impossible.

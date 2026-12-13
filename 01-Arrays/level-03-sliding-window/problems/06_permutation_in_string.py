@@ -2,6 +2,7 @@
 Problem: Permutation in String
 Difficulty: Medium
 Pattern: Fixed-size sliding window + char count comparison
+LeetCode: https://leetcode.com/problems/permutation-in-string/
 
 Given s1 and s2, return True if s2 CONTAINS any permutation of s1.
 Equivalently: does s2 contain a substring whose character counts match s1 exactly?

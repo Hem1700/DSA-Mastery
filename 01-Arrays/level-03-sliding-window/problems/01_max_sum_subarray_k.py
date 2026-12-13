@@ -2,6 +2,7 @@
 Problem: Maximum Sum Subarray of Size K
 Difficulty: Easy
 Pattern: Fixed-size sliding window
+LeetCode: https://leetcode.com/problems/maximum-average-subarray-i/
 
 Given an array of positive integers and k, return the maximum sum of any
 contiguous subarray of size k.

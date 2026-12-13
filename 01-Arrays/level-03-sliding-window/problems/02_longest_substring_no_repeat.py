@@ -2,6 +2,7 @@
 Problem: Longest Substring Without Repeating Characters
 Difficulty: Medium
 Pattern: Variable sliding window + hashmap
+LeetCode: https://leetcode.com/problems/longest-substring-without-repeating-characters/
 
 Given a string s, return the length of the longest substring without
 repeating characters.

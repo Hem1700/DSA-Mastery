@@ -2,6 +2,7 @@
 Problem: Koko Eating Bananas
 Difficulty: Medium
 Pattern: Binary search on the answer  (THE pattern worth mastering)
+LeetCode: https://leetcode.com/problems/koko-eating-bananas/
 
 Koko has piles of bananas (piles[i] = count in pile i). She eats k bananas
 per hour. If a pile has fewer than k, she eats the whole pile and waits

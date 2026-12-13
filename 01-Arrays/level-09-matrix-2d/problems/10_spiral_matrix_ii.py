@@ -2,6 +2,7 @@
 Problem: Spiral Matrix II
 Difficulty: Medium
 Pattern: Fill via shrinking boundaries (sibling of Spiral Order #02)
+LeetCode: https://leetcode.com/problems/spiral-matrix-ii/
 
 Given n, generate an n x n matrix filled with numbers 1..n^2 in spiral order
 (clockwise from the top-left).

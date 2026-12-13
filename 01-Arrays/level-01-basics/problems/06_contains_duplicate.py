@@ -2,6 +2,7 @@
 Problem: Contains Duplicate
 Difficulty: Easy
 Pattern: Hashset lookup
+LeetCode: https://leetcode.com/problems/contains-duplicate/
 
 Return True if any value appears at least twice in the array, else False.
 

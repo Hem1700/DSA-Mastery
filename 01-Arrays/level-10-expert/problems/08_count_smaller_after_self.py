@@ -2,6 +2,7 @@
 Problem: Count of Smaller Numbers After Self
 Difficulty: Hard
 Pattern: Merge sort with index tracking  (or BIT / segment tree)
+LeetCode: https://leetcode.com/problems/count-of-smaller-numbers-after-self/
 
 Given an integer array nums, return a NEW array counts where
     counts[i] = number of j > i with nums[j] < nums[i].

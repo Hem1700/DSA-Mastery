@@ -2,6 +2,7 @@
 Problem: Find All Anagrams in a String
 Difficulty: Medium
 Pattern: Fixed-size sliding window + char count comparison
+LeetCode: https://leetcode.com/problems/find-all-anagrams-in-a-string/
 
 Given strings s and p, return the START INDICES of every substring of s
 that is an anagram of p.

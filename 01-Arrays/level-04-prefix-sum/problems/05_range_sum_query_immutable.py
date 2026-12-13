@@ -2,6 +2,7 @@
 Problem: Range Sum Query - Immutable
 Difficulty: Easy (but important class-design practice)
 Pattern: Prefix sum, precomputed
+LeetCode: https://leetcode.com/problems/range-sum-query-immutable/
 
 Implement a class NumArray that:
     - Is initialized with an integer array nums.

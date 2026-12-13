@@ -2,6 +2,7 @@
 Problem: Find Pivot Index
 Difficulty: Easy
 Pattern: Prefix sum
+LeetCode: https://leetcode.com/problems/find-pivot-index/
 
 Return the leftmost index i such that the sum of elements strictly to the
 left of i equals the sum of elements strictly to the right. Return -1 if none.

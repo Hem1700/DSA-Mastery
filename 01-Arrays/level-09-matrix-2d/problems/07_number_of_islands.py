@@ -2,6 +2,7 @@
 Problem: Number of Islands
 Difficulty: Medium
 Pattern: DFS/BFS on a grid
+LeetCode: https://leetcode.com/problems/number-of-islands/
 
 Given an m x n 2D grid of '1' (land) and '0' (water), return the number of
 islands. An island is a maximally connected group of '1's (4-directional

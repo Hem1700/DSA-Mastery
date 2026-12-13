@@ -2,6 +2,7 @@
 Problem: Container With Most Water
 Difficulty: Medium
 Pattern: Two pointers (opposite ends) + greedy
+LeetCode: https://leetcode.com/problems/container-with-most-water/
 
 Given n non-negative integers representing the heights of vertical lines,
 find two lines that form the container holding the most water.

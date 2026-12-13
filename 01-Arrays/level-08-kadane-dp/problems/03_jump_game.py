@@ -2,6 +2,7 @@
 Problem: Jump Game
 Difficulty: Medium
 Pattern: Greedy / DP on reachability
+LeetCode: https://leetcode.com/problems/jump-game/
 
 Given a non-negative integer array nums. You start at index 0.
 nums[i] = the maximum jump length from that index.

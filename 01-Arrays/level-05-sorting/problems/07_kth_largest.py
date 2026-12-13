@@ -2,6 +2,7 @@
 Problem: Kth Largest Element in an Array
 Difficulty: Medium
 Pattern: Quickselect (optimal), Min-heap (simplest), or sort
+LeetCode: https://leetcode.com/problems/kth-largest-element-in-an-array/
 
 Given an integer array nums and an integer k, return the K-th LARGEST
 element in the array. Note: it's the k-th in sorted order, not the k-th distinct.

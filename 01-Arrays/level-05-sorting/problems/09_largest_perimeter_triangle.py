@@ -2,6 +2,7 @@
 Problem: Largest Perimeter Triangle
 Difficulty: Easy
 Pattern: Sort + greedy scan (three adjacent after sort)
+LeetCode: https://leetcode.com/problems/largest-perimeter-triangle/
 
 Given an array of positive side lengths, return the largest perimeter of a
 triangle you can form using three of them. Return 0 if no triangle is possible.

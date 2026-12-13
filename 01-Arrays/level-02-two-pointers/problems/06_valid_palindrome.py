@@ -2,6 +2,7 @@
 Problem: Valid Palindrome
 Difficulty: Easy
 Pattern: Two pointers (opposite ends) + character filtering
+LeetCode: https://leetcode.com/problems/valid-palindrome/
 
 A phrase is a palindrome if, after converting uppercase to lowercase and
 REMOVING all non-alphanumeric characters, it reads the same forwards and

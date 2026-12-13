@@ -2,6 +2,7 @@
 Problem: Sort Array by Parity
 Difficulty: Easy
 Pattern: Two pointers partition (Dutch flag's little brother)
+LeetCode: https://leetcode.com/problems/sort-array-by-parity/
 
 Rearrange nums so that every EVEN number appears before every ODD number.
 Order within each group doesn't matter. In-place is encouraged.

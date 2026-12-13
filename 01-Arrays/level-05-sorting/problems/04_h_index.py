@@ -2,6 +2,7 @@
 Problem: H-Index
 Difficulty: Medium
 Pattern: Sort + scan  (also: counting sort O(n))
+LeetCode: https://leetcode.com/problems/h-index/
 
 Given an array citations where citations[i] is the number of citations a
 researcher received for their i-th paper, return their h-index:

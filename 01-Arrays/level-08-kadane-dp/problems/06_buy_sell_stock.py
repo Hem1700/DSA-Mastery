@@ -2,6 +2,7 @@
 Problem: Best Time to Buy and Sell Stock
 Difficulty: Easy
 Pattern: Single-pass with running minimum
+LeetCode: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 
 Given an array prices where prices[i] is the stock price on day i, return
 the MAXIMUM profit from a SINGLE buy and SINGLE sell (buy must come first).

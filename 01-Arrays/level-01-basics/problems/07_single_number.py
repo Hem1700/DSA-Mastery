@@ -2,6 +2,7 @@
 Problem: Single Number
 Difficulty: Easy
 Pattern: XOR trick (bit manipulation on arrays)
+LeetCode: https://leetcode.com/problems/single-number/
 
 Every element appears TWICE except for ONE element which appears once.
 Find that one. Must run in O(n) time and O(1) EXTRA space.

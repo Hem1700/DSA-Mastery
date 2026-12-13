@@ -2,6 +2,7 @@
 Problem: Sqrt(x)
 Difficulty: Easy
 Pattern: Binary search on the answer (integer sqrt)
+LeetCode: https://leetcode.com/problems/sqrtx/
 
 Given a non-negative integer x, return the integer part of sqrt(x).
 (You may NOT use built-in Math.sqrt / ** 0.5.)

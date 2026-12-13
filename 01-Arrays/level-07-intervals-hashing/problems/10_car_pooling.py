@@ -2,6 +2,7 @@
 Problem: Car Pooling
 Difficulty: Medium
 Pattern: Sweep line (diff array / +p at pickup, -p at dropoff)
+LeetCode: https://leetcode.com/problems/car-pooling/
 
 You have capacity empty seats and a list of trips [num_passengers, start, end].
 Trip means at location start pick up num_passengers; at location end drop them off.

@@ -2,6 +2,7 @@
 Problem: Game of Life
 Difficulty: Medium
 Pattern: In-place state encoding (use extra bits to defer updates)
+LeetCode: https://leetcode.com/problems/game-of-life/
 
 Conway's Game of Life rules on an m x n grid of 0s (dead) and 1s (alive):
     1. Any live cell with fewer than 2 live neighbors dies (underpop).

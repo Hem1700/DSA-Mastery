@@ -2,6 +2,7 @@
 Problem: Plus One
 Difficulty: Easy
 Pattern: Digit-by-digit carry
+LeetCode: https://leetcode.com/problems/plus-one/
 
 Given a non-negative integer represented as a list of digits (most significant
 digit first, no leading zeros except for the number 0 itself), add one and

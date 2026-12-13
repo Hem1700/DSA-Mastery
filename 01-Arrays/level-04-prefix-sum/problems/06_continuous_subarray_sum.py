@@ -2,6 +2,7 @@
 Problem: Continuous Subarray Sum
 Difficulty: Medium
 Pattern: Prefix sum modulo K + hashmap of first-seen index
+LeetCode: https://leetcode.com/problems/continuous-subarray-sum/
 
 Given an integer array nums and an integer k, return True if there EXISTS a
 CONTIGUOUS subarray of length AT LEAST 2 whose sum is a MULTIPLE of k.

@@ -2,6 +2,7 @@
 Problem: Meeting Rooms II
 Difficulty: Medium
 Pattern: Min-heap of end times  (or sweep line of +1/-1 events)
+LeetCode: https://leetcode.com/problems/meeting-rooms-ii/
 
 Given meeting intervals [[start, end], ...], return the minimum number of
 conference rooms required so no two overlapping meetings share a room.

@@ -2,6 +2,7 @@
 Problem: Word Search
 Difficulty: Medium
 Pattern: DFS + backtracking on a grid
+LeetCode: https://leetcode.com/problems/word-search/
 
 Given an m x n grid of characters and a target word, return True if word
 EXISTS in the grid. The word must be formed from letters of adjacent cells

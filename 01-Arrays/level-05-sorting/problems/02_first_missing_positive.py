@@ -2,6 +2,7 @@
 Problem: First Missing Positive
 Difficulty: Hard
 Pattern: Cyclic sort / index-as-key
+LeetCode: https://leetcode.com/problems/first-missing-positive/
 
 Given an unsorted integer array, find the smallest positive integer MISSING.
 Must run in O(n) time and use O(1) extra space.

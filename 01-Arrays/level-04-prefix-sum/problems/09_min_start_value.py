@@ -2,6 +2,7 @@
 Problem: Minimum Value to Get Positive Step-by-Step Sum
 Difficulty: Easy
 Pattern: Running min of prefix sums
+LeetCode: https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/
 
 Given an array nums, find the MINIMUM positive integer `startValue` such that
 the step-by-step running total (starting from startValue and adding nums in
