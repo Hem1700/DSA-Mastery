@@ -27,8 +27,19 @@ from typing import List
 
 
 def single_number(nums: List[int]) -> int:
-    # Your code here
-    pass
+    seen = set()
+    for x in nums:
+        if x in seen:
+            seen.discard(x)
+        else:
+            seen.add(x)
+    return seen.pop()
+
+            
+        
+
+
+            
 
 
 if __name__ == "__main__":
