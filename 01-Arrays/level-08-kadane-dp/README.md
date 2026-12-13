@@ -24,6 +24,11 @@ That `max(x, cur + x)` is the entire insight: either extend the current subarray
 3. `03_jump_game.py` — Greedy OR DP; farthest reachable
 4. `04_house_robber.py` — Linear DP, two states per index
 5. `05_longest_increasing_subsequence.py` — O(n log n) patience sorting variant
+6. `06_buy_sell_stock.py` — One-pass with running min
+7. `07_buy_sell_stock_ii.py` — Sum of positive daily deltas
+8. `08_max_circular_subarray.py` — Kadane twice + total - min trick
+9. `09_coin_change.py` — Bottom-up DP, min coins
+10. `10_partition_equal_subset_sum.py` — Subset-sum 0/1 knapsack
 
 ## Pattern learned
 **At each index, make a local decision.** Extend or restart. Take or skip. That local choice, carried left to right with a running best, is what 1D array DP is.

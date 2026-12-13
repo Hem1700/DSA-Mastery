@@ -10,18 +10,18 @@ An array is a contiguous block of memory with O(1) random access. That simple pr
 
 | Level | Focus | Pattern | Problems |
 |-------|-------|---------|----------|
-| 1 | **Basics** | Iteration, min/max, reversal, in-place | 5 |
-| 2 | **Two Pointers** | Opposite ends, same direction | 5 |
-| 3 | **Sliding Window** | Fixed and variable windows | 5 |
-| 4 | **Prefix Sum** | Running totals, range queries | 5 |
-| 5 | **Sorting-based** | Sort + scan, Dutch flag, cyclic sort | 5 |
-| 6 | **Binary Search** | Search, rotated arrays, boundaries | 5 |
-| 7 | **Intervals & Hashing** | Merge, overlap, dedupe | 5 |
-| 8 | **Kadane & DP on arrays** | Max subarray family | 5 |
-| 9 | **Matrix (2D arrays)** | Traversal, rotation, spiral | 5 |
-| 10 | **Expert** | Monotonic stack on arrays, hardest patterns | 5 |
+| 1 | **Basics** | Iteration, min/max, reversal, in-place | 10 |
+| 2 | **Two Pointers** | Opposite ends, same direction | 10 |
+| 3 | **Sliding Window** | Fixed and variable windows | 10 |
+| 4 | **Prefix Sum** | Running totals, range queries, 2D prefix | 10 |
+| 5 | **Sorting-based** | Sort + scan, Dutch flag, cyclic sort | 10 |
+| 6 | **Binary Search** | Search, rotated arrays, boundaries, on the answer | 10 |
+| 7 | **Intervals & Hashing** | Merge, overlap, dedupe, sweep | 10 |
+| 8 | **Kadane & DP on arrays** | Max subarray family, knapsack | 10 |
+| 9 | **Matrix (2D arrays)** | Traversal, rotation, DFS, in-place state | 10 |
+| 10 | **Expert** | Monotonic stack/deque, merge-sort tricks, LIS | 10 |
 
-**Total: 50 array problems covering every major pattern.**
+**Total: 100 array problems covering every major pattern.**
 
 ## Recommended cadence
 

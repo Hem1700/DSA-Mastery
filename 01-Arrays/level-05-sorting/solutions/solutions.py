@@ -71,3 +71,69 @@ def largest_number(nums: List[int]) -> str:
     strs.sort(key=cmp_to_key(cmp))
     out = "".join(strs)
     return "0" if out[0] == "0" else out
+
+
+# 06: Sort Array by Parity. Two pointers, O(n), O(1).
+def sort_array_by_parity(nums: List[int]) -> List[int]:
+    lo, hi = 0, len(nums) - 1
+    while lo < hi:
+        if nums[lo] % 2 == 0:
+            lo += 1
+        elif nums[hi] % 2 == 1:
+            hi -= 1
+        else:
+            nums[lo], nums[hi] = nums[hi], nums[lo]
+            lo += 1
+            hi -= 1
+    return nums
+
+
+# 07: Kth Largest. Min-heap of size k: O(n log k). Clearest for interviews.
+import heapq as _hq
+def find_kth_largest(nums: List[int], k: int) -> int:
+    heap: List[int] = []
+    for x in nums:
+        _hq.heappush(heap, x)
+        if len(heap) > k:
+            _hq.heappop(heap)
+    return heap[0]
+# Quickselect variant (avg O(n)):
+#     import random
+#     def qs(lo, hi, target):
+#         if lo == hi: return nums[lo]
+#         pi = random.randint(lo, hi)
+#         nums[pi], nums[hi] = nums[hi], nums[pi]
+#         store = lo
+#         for i in range(lo, hi):
+#             if nums[i] < nums[hi]:
+#                 nums[i], nums[store] = nums[store], nums[i]
+#                 store += 1
+#         nums[store], nums[hi] = nums[hi], nums[store]
+#         if store == target: return nums[store]
+#         if store < target:  return qs(store+1, hi, target)
+#         return qs(lo, store-1, target)
+#     return qs(0, len(nums)-1, len(nums)-k)
+
+
+# 08: Wiggle Sort, O(n) greedy.
+def wiggle_sort(nums: List[int]) -> None:
+    for i in range(len(nums) - 1):
+        if (i % 2 == 0 and nums[i] > nums[i + 1]) or \
+           (i % 2 == 1 and nums[i] < nums[i + 1]):
+            nums[i], nums[i + 1] = nums[i + 1], nums[i]
+
+
+# 09: Largest Perimeter Triangle. Sort + scan from the back.
+def largest_perimeter(nums: List[int]) -> int:
+    nums.sort()
+    for i in range(len(nums) - 1, 1, -1):
+        if nums[i - 2] + nums[i - 1] > nums[i]:
+            return nums[i - 2] + nums[i - 1] + nums[i]
+    return 0
+
+
+# 10: Minimum Absolute Difference. Sort + two scans.
+def minimum_abs_difference(nums: List[int]) -> List[List[int]]:
+    nums = sorted(nums)
+    min_diff = min(nums[i + 1] - nums[i] for i in range(len(nums) - 1))
+    return [[nums[i], nums[i + 1]] for i in range(len(nums) - 1) if nums[i + 1] - nums[i] == min_diff]

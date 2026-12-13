@@ -13,6 +13,11 @@
 3. `03_sliding_window_maximum.py` — Monotonic deque
 4. `04_median_of_two_sorted_arrays.py` — Binary search on the partition (O(log(min(m,n))))
 5. `05_max_rectangle_in_matrix.py` — Reduces to histogram problem per row
+6. `06_candy.py` — Two-pass greedy
+7. `07_max_sum_3_subarrays.py` — Prefix + left-best + right-best precompute
+8. `08_count_smaller_after_self.py` — Merge sort with index tracking
+9. `09_shortest_subarray_sum_at_least_k.py` — Monotonic deque on prefix sums (negatives break sliding window)
+10. `10_russian_doll_envelopes.py` — 2D sort trick + LIS
 
 ## Pattern learned
 **Monotonic stacks and deques** are the secret weapon for "next greater/smaller" and "max in window." They turn O(n²) into O(n). Once you see the pattern — "I keep popping while the stack top is worse than current" — you'll see it everywhere.

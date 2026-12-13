@@ -1,4 +1,5 @@
 """Level 10 Solutions — Expert / Interview Killers."""
+import bisect
 from collections import deque
 from typing import List
 
@@ -95,3 +96,122 @@ def maximal_rectangle(matrix: List[List[str]]) -> int:
             heights[j] = heights[j] + 1 if row[j] == "1" else 0
         best = max(best, largest_rectangle_area(heights))
     return best
+
+
+# 06: Candy. Two-pass greedy. O(n), O(n).
+def candy(ratings: List[int]) -> int:
+    n = len(ratings)
+    c = [1] * n
+    for i in range(1, n):
+        if ratings[i] > ratings[i - 1]:
+            c[i] = c[i - 1] + 1
+    for i in range(n - 2, -1, -1):
+        if ratings[i] > ratings[i + 1] and c[i] <= c[i + 1]:
+            c[i] = c[i + 1] + 1
+    return sum(c)
+
+
+# 07: Max Sum of 3 Non-Overlapping Subarrays. Prefix + left/right best. O(n).
+def max_sum_of_three_subarrays(nums: List[int], k: int) -> List[int]:
+    n = len(nums)
+    # window sums of length k
+    s = [0] * (n - k + 1)
+    cur = sum(nums[:k])
+    s[0] = cur
+    for i in range(1, n - k + 1):
+        cur += nums[i + k - 1] - nums[i - 1]
+        s[i] = cur
+    # left[i]: index in [0..i] with max window sum (lex smallest on ties)
+    L = len(s)
+    left = [0] * L
+    best = 0
+    for i in range(L):
+        if s[i] > s[best]:
+            best = i
+        left[i] = best
+    # right[i]: index in [i..L-1] with max window sum (lex smallest on ties -> strict >)
+    right = [0] * L
+    best = L - 1
+    for i in range(L - 1, -1, -1):
+        if s[i] >= s[best]:
+            best = i
+        right[i] = best
+    # middle in [k .. L-1-k]
+    out = [0, 0, 0]
+    best_sum = -1
+    for m in range(k, L - k):
+        li = left[m - k]
+        ri = right[m + k]
+        total = s[li] + s[m] + s[ri]
+        if total > best_sum:
+            best_sum = total
+            out = [li, m, ri]
+    return out
+
+
+# 08: Count of Smaller After Self. Merge sort with index tracking. O(n log n).
+def count_smaller(nums: List[int]) -> List[int]:
+    n = len(nums)
+    counts = [0] * n
+    indices = list(range(n))
+
+    def merge_sort(arr: List[int]) -> List[int]:
+        if len(arr) <= 1:
+            return arr
+        mid = len(arr) // 2
+        left = merge_sort(arr[:mid])
+        right = merge_sort(arr[mid:])
+        merged: List[int] = []
+        i = j = 0
+        right_smaller = 0
+        while i < len(left) and j < len(right):
+            if nums[right[j]] < nums[left[i]]:
+                merged.append(right[j])
+                j += 1
+                right_smaller += 1
+            else:
+                counts[left[i]] += right_smaller
+                merged.append(left[i])
+                i += 1
+        while i < len(left):
+            counts[left[i]] += right_smaller
+            merged.append(left[i])
+            i += 1
+        while j < len(right):
+            merged.append(right[j])
+            j += 1
+        return merged
+
+    merge_sort(indices)
+    return counts
+
+
+# 09: Shortest Subarray Sum At Least K. Monotonic deque on prefix sums. O(n).
+from collections import deque as _deque
+def shortest_subarray(nums: List[int], k: int) -> int:
+    n = len(nums)
+    prefix = [0] * (n + 1)
+    for i, x in enumerate(nums):
+        prefix[i + 1] = prefix[i] + x
+    dq: _deque = _deque()
+    best = n + 1
+    for j in range(n + 1):
+        while dq and prefix[j] - prefix[dq[0]] >= k:
+            best = min(best, j - dq.popleft())
+        while dq and prefix[dq[-1]] >= prefix[j]:
+            dq.pop()
+        dq.append(j)
+    return best if best <= n else -1
+
+
+# 10: Russian Doll Envelopes. Sort trick + LIS. O(n log n).
+def max_envelopes(envelopes: List[List[int]]) -> int:
+    envelopes.sort(key=lambda x: (x[0], -x[1]))
+    tails: List[int] = []
+    for _, h in envelopes:
+        i = bisect.bisect_left(tails, h)
+        if i == len(tails):
+            tails.append(h)
+        else:
+            tails[i] = h
+    return len(tails)

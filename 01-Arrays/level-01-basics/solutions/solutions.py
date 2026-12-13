@@ -93,3 +93,62 @@ def rotate(nums: List[int], k: int) -> None:
 # Reversing the whole array sends i -> n-1-i. Reversing [0..k-1] sends
 # the first k back into their original relative order but moved to the end,
 # and reversing [k..n-1] does the same for the last n-k. Net effect = rotation.
+
+
+# -----------------------------------------------------------------------------
+# 06: Contains Duplicate. O(n) time, O(n) space.
+# -----------------------------------------------------------------------------
+def contains_duplicate(nums: List[int]) -> bool:
+    seen = set()
+    for x in nums:
+        if x in seen:
+            return True
+        seen.add(x)
+    return False
+# One-liner alternative:
+#     return len(set(nums)) != len(nums)
+
+
+# -----------------------------------------------------------------------------
+# 07: Single Number. O(n) time, O(1) space, XOR trick.
+# -----------------------------------------------------------------------------
+def single_number(nums: List[int]) -> int:
+    out = 0
+    for x in nums:
+        out ^= x
+    return out
+
+
+# -----------------------------------------------------------------------------
+# 08: Missing Number. Gauss-sum formula. O(n) time, O(1) space.
+# -----------------------------------------------------------------------------
+def missing_number(nums: List[int]) -> int:
+    n = len(nums)
+    return n * (n + 1) // 2 - sum(nums)
+
+
+# -----------------------------------------------------------------------------
+# 09: Plus One. Walk from the back with carry. O(n) time.
+# -----------------------------------------------------------------------------
+def plus_one(digits: List[int]) -> List[int]:
+    for i in range(len(digits) - 1, -1, -1):
+        if digits[i] < 9:
+            digits[i] += 1
+            return digits
+        digits[i] = 0
+    return [1] + digits          # all were 9s
+
+
+# -----------------------------------------------------------------------------
+# 10: Second Largest Distinct. Single-pass with two trackers.
+# The `x != largest` guard enforces "distinct". Forgetting it is the classic bug.
+# -----------------------------------------------------------------------------
+def second_largest(nums: List[int]) -> int:
+    largest = second = float("-inf")
+    for x in nums:
+        if x > largest:
+            second = largest
+            largest = x
+        elif x > second and x != largest:
+            second = x
+    return -1 if second == float("-inf") else second

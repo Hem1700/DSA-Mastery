@@ -81,3 +81,78 @@ def min_eating_speed(piles: List[int], h: int) -> int:
         else:
             lo = mid + 1
     return lo
+
+
+# 06: Find Minimum in Rotated Sorted Array. O(log n).
+def find_min(nums: List[int]) -> int:
+    lo, hi = 0, len(nums) - 1
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if nums[mid] > nums[hi]:
+            lo = mid + 1
+        else:
+            hi = mid
+    return nums[lo]
+
+
+# 07: Search Insert Position. lower_bound.
+def search_insert(nums: List[int], target: int) -> int:
+    lo, hi = 0, len(nums)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if nums[mid] < target:
+            lo = mid + 1
+        else:
+            hi = mid
+    return lo
+
+
+# 08: Sqrt(x), integer part. O(log x).
+def my_sqrt(x: int) -> int:
+    if x < 2:
+        return x
+    lo, hi = 1, x // 2 + 1
+    while lo < hi:
+        mid = (lo + hi + 1) // 2        # upper mid so lo moves forward
+        if mid * mid <= x:
+            lo = mid
+        else:
+            hi = mid - 1
+    return lo
+
+
+# 09: Valid Perfect Square. O(log n).
+def is_perfect_square(num: int) -> bool:
+    lo, hi = 1, num
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        sq = mid * mid
+        if sq == num:
+            return True
+        if sq < num:
+            lo = mid + 1
+        else:
+            hi = mid - 1
+    return False
+
+
+# 10: Capacity to Ship Packages. Binary search on answer. O(n log sum).
+def ship_within_days(weights: List[int], days: int) -> int:
+    def feasible(cap: int) -> bool:
+        used = 1
+        cur = 0
+        for w in weights:
+            if cur + w > cap:
+                used += 1
+                cur = 0
+            cur += w
+        return used <= days
+
+    lo, hi = max(weights), sum(weights)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if feasible(mid):
+            hi = mid
+        else:
+            lo = mid + 1
+    return lo

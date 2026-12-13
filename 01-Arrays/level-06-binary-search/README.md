@@ -25,6 +25,11 @@ return lo  # leftmost index where condition is True
 3. `03_find_peak_element.py` — Binary search without sorted input
 4. `04_find_first_last_position.py` — Boundary pattern
 5. `05_koko_eating_bananas.py` — Binary search on the answer (classic)
+6. `06_find_min_rotated.py` — Find pivot via nums[mid] vs nums[hi]
+7. `07_search_insert_position.py` — lower_bound in one line
+8. `08_sqrt.py` — Integer sqrt via binary search
+9. `09_valid_perfect_square.py` — Classic exact-hit binary search
+10. `10_ship_packages.py` — Binary search on the answer + feasibility sim
 
 ## Pattern learned
 **Monotonicity enables binary search.** The array doesn't have to be sorted; the predicate just has to be monotonic (False...False, True...True). Once you see "minimum X such that..." or "maximum Y such that...", binary search on the answer is usually it.

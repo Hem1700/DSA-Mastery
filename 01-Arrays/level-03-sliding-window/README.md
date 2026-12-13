@@ -29,6 +29,11 @@ Memorize this. Every variable sliding-window problem is a riff on it.
 3. `03_longest_ones_after_k_flips.py` — Variable window + count of zeros
 4. `04_fruit_into_baskets.py` — Longest subarray with at most 2 distinct values
 5. `05_minimum_window_sum.py` — Smallest subarray with sum ≥ target
+6. `06_permutation_in_string.py` — Fixed window + char-count match
+7. `07_longest_k_distinct.py` — Generalization of fruit baskets
+8. `08_max_consecutive_ones.py` — Running counter warmup
+9. `09_subarray_product_less_than_k.py` — "Count subarrays ending at right" trick
+10. `10_find_all_anagrams.py` — Fixed window + collect indices
 
 ## Pattern learned
 **Monotonic expansion/contraction.** A window never moves backward; `left` and `right` each visit each index at most once → O(n).

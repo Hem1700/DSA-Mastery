@@ -20,6 +20,11 @@
 3. `03_set_matrix_zeroes.py` — O(1) space using first row/col as markers
 4. `04_search_2d_matrix_ii.py` — Staircase search from top-right, O(m+n)
 5. `05_valid_sudoku.py` — Row/col/box hashsets; the box index trick
+6. `06_diagonal_traverse.py` — Anti-diagonal iteration (i+j constant)
+7. `07_number_of_islands.py` — DFS/BFS on grid; mutate as visited marker
+8. `08_game_of_life.py` — In-place state encoding with extra bit
+9. `09_word_search.py` — DFS + backtracking on grid
+10. `10_spiral_matrix_ii.py` — Fill with shrinking boundaries
 
 ## Pattern learned
 **Think in terms of boundaries and invariants.** In 2D, you're almost always maintaining a shrinking rectangle, a monotonically moving pointer across rows+cols, or a reusable marker lane.

@@ -95,3 +95,115 @@ def is_valid_sudoku(board: List[List[str]]) -> bool:
             cols[j].add(v)
             boxes[b].add(v)
     return True
+
+
+# 06: Diagonal Traverse. O(m*n).
+def find_diagonal_order(mat: List[List[int]]) -> List[int]:
+    if not mat:
+        return []
+    m, n = len(mat), len(mat[0])
+    out: List[int] = []
+    for d in range(m + n - 1):
+        if d % 2 == 0:
+            r = min(d, m - 1)
+            c = d - r
+            while r >= 0 and c < n:
+                out.append(mat[r][c])
+                r -= 1
+                c += 1
+        else:
+            c = min(d, n - 1)
+            r = d - c
+            while c >= 0 and r < m:
+                out.append(mat[r][c])
+                r += 1
+                c -= 1
+    return out
+
+
+# 07: Number of Islands. DFS, mutating the grid as visited marker. O(m*n).
+def num_islands(grid: List[List[str]]) -> int:
+    if not grid or not grid[0]:
+        return 0
+    m, n = len(grid), len(grid[0])
+
+    def dfs(r: int, c: int) -> None:
+        if r < 0 or r >= m or c < 0 or c >= n or grid[r][c] != "1":
+            return
+        grid[r][c] = "0"
+        dfs(r + 1, c); dfs(r - 1, c); dfs(r, c + 1); dfs(r, c - 1)
+
+    count = 0
+    for r in range(m):
+        for c in range(n):
+            if grid[r][c] == "1":
+                count += 1
+                dfs(r, c)
+    return count
+
+
+# 08: Game of Life. Encode next state in bit 1. O(m*n), O(1).
+def game_of_life(board: List[List[int]]) -> None:
+    m, n = len(board), len(board[0])
+    for r in range(m):
+        for c in range(n):
+            live = 0
+            for dr in (-1, 0, 1):
+                for dc in (-1, 0, 1):
+                    if dr == 0 and dc == 0:
+                        continue
+                    nr, nc = r + dr, c + dc
+                    if 0 <= nr < m and 0 <= nc < n and (board[nr][nc] & 1):
+                        live += 1
+            old = board[r][c] & 1
+            if old == 1 and (live == 2 or live == 3):
+                board[r][c] |= 2
+            elif old == 0 and live == 3:
+                board[r][c] |= 2
+    for r in range(m):
+        for c in range(n):
+            board[r][c] >>= 1
+
+
+# 09: Word Search. DFS + backtracking. O(m*n*4^L) worst.
+def exist(board: List[List[str]], word: str) -> bool:
+    m, n = len(board), len(board[0])
+
+    def dfs(r: int, c: int, k: int) -> bool:
+        if k == len(word):
+            return True
+        if r < 0 or r >= m or c < 0 or c >= n or board[r][c] != word[k]:
+            return False
+        tmp = board[r][c]
+        board[r][c] = "#"
+        found = (dfs(r + 1, c, k + 1) or dfs(r - 1, c, k + 1)
+                 or dfs(r, c + 1, k + 1) or dfs(r, c - 1, k + 1))
+        board[r][c] = tmp
+        return found
+
+    for r in range(m):
+        for c in range(n):
+            if dfs(r, c, 0):
+                return True
+    return False
+
+
+# 10: Spiral Matrix II. Fill with shrinking boundaries. O(n^2).
+def generate_matrix(n: int) -> List[List[int]]:
+    m = [[0] * n for _ in range(n)]
+    top, bottom, left, right = 0, n - 1, 0, n - 1
+    k = 1
+    while k <= n * n:
+        for j in range(left, right + 1):
+            m[top][j] = k; k += 1
+        top += 1
+        for i in range(top, bottom + 1):
+            m[i][right] = k; k += 1
+        right -= 1
+        for j in range(right, left - 1, -1):
+            m[bottom][j] = k; k += 1
+        bottom -= 1
+        for i in range(bottom, top - 1, -1):
+            m[i][left] = k; k += 1
+        left += 1
+    return m

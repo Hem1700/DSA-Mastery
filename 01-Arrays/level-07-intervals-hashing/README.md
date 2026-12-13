@@ -19,6 +19,11 @@
 3. `03_meeting_rooms_ii.py` — Minimum rooms (heap or sweep)
 4. `04_longest_consecutive_sequence.py` — O(n) using a set; the trick is where you start
 5. `05_group_anagrams.py` — Canonical key (sorted string or count tuple)
+6. `06_two_sum.py` — The foundational hashmap problem
+7. `07_non_overlapping_intervals.py` — Sort by end, greedy keep
+8. `08_arrows_balloons.py` — Classic sort-by-end greedy
+9. `09_interval_list_intersections.py` — Two-pointer merge
+10. `10_car_pooling.py` — Sweep line / diff array
 
 ## Pattern learned
 **Preprocessing changes the problem.** Sort by start: overlap → neighbor check. Hash by canonical form: grouping → O(1) lookup. In both cases the hard work is finding the right key/order.

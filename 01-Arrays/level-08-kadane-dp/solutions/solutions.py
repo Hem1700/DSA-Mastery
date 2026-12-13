@@ -58,3 +58,62 @@ def length_of_LIS(nums: List[int]) -> int:
         else:
             tails[i] = x
     return len(tails)
+
+
+# 06: Best Time to Buy and Sell Stock. O(n), O(1).
+def max_profit_once(prices: List[int]) -> int:
+    best = 0
+    lo = prices[0]
+    for p in prices[1:]:
+        if p < lo:
+            lo = p
+        elif p - lo > best:
+            best = p - lo
+    return best
+
+
+# 07: Best Time II (unlimited transactions). Sum of positive deltas. O(n), O(1).
+def max_profit_many(prices: List[int]) -> int:
+    return sum(max(0, prices[i] - prices[i - 1]) for i in range(1, len(prices)))
+
+
+# 08: Max Circular Subarray. Kadane max + Kadane min + total trick. O(n), O(1).
+def max_subarray_sum_circular(nums: List[int]) -> int:
+    cur_max = best_max = nums[0]
+    cur_min = best_min = nums[0]
+    total = nums[0]
+    for x in nums[1:]:
+        cur_max = max(x, cur_max + x)
+        best_max = max(best_max, cur_max)
+        cur_min = min(x, cur_min + x)
+        best_min = min(best_min, cur_min)
+        total += x
+    if best_max < 0:
+        return best_max                    # all negative; wrap would give empty subarray
+    return max(best_max, total - best_min)
+
+
+# 09: Coin Change. Bottom-up DP. O(amount * len(coins)) time, O(amount) space.
+def coin_change(coins: List[int], amount: int) -> int:
+    INF = amount + 1
+    dp = [0] + [INF] * amount
+    for a in range(1, amount + 1):
+        for c in coins:
+            if c <= a and dp[a - c] + 1 < dp[a]:
+                dp[a] = dp[a - c] + 1
+    return -1 if dp[amount] == INF else dp[amount]
+
+
+# 10: Partition Equal Subset Sum. Subset-sum DP, backward iteration. O(n * target) / O(target).
+def can_partition(nums: List[int]) -> bool:
+    total = sum(nums)
+    if total % 2:
+        return False
+    target = total // 2
+    dp = [False] * (target + 1)
+    dp[0] = True
+    for x in nums:
+        for j in range(target, x - 1, -1):
+            if dp[j - x]:
+                dp[j] = True
+    return dp[target]

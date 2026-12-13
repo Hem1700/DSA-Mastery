@@ -83,3 +83,84 @@ def merge(nums1: List[int], m: int, nums2: List[int], n: int) -> None:
             nums1[k] = nums2[j]
             j -= 1
         k -= 1
+
+
+# 06: Valid Palindrome. O(n) time, O(1) space.
+def is_palindrome(s: str) -> bool:
+    lo, hi = 0, len(s) - 1
+    while lo < hi:
+        while lo < hi and not s[lo].isalnum():
+            lo += 1
+        while lo < hi and not s[hi].isalnum():
+            hi -= 1
+        if s[lo].lower() != s[hi].lower():
+            return False
+        lo += 1
+        hi -= 1
+    return True
+
+
+# 07: Squares of Sorted Array. O(n) time, O(n) output.
+# Fill result from the BACK using |nums[lo]| vs |nums[hi]|.
+def sorted_squares(nums: List[int]) -> List[int]:
+    n = len(nums)
+    out = [0] * n
+    lo, hi, k = 0, n - 1, n - 1
+    while lo <= hi:
+        if abs(nums[lo]) > abs(nums[hi]):
+            out[k] = nums[lo] * nums[lo]
+            lo += 1
+        else:
+            out[k] = nums[hi] * nums[hi]
+            hi -= 1
+        k -= 1
+    return out
+
+
+# 08: Remove Element. O(n), O(1). Slow/fast pattern.
+def remove_element(nums: List[int], val: int) -> int:
+    slow = 0
+    for fast in range(len(nums)):
+        if nums[fast] != val:
+            nums[slow] = nums[fast]
+            slow += 1
+    return slow
+
+
+# 09: Is Subsequence. O(len(t)), O(1) space.
+def is_subsequence(s: str, t: str) -> bool:
+    i = 0
+    for ch in t:
+        if i < len(s) and s[i] == ch:
+            i += 1
+    return i == len(s)
+
+
+# 10: 4Sum. O(n^3) time. Dedup is the whole art.
+def four_sum(nums: List[int], target: int) -> List[List[int]]:
+    nums = sorted(nums)
+    n = len(nums)
+    out: List[List[int]] = []
+    for i in range(n - 3):
+        if i > 0 and nums[i] == nums[i - 1]:
+            continue
+        for j in range(i + 1, n - 2):
+            if j > i + 1 and nums[j] == nums[j - 1]:
+                continue
+            lo, hi = j + 1, n - 1
+            need = target - nums[i] - nums[j]
+            while lo < hi:
+                s = nums[lo] + nums[hi]
+                if s == need:
+                    out.append([nums[i], nums[j], nums[lo], nums[hi]])
+                    lo += 1
+                    hi -= 1
+                    while lo < hi and nums[lo] == nums[lo - 1]:
+                        lo += 1
+                    while lo < hi and nums[hi] == nums[hi + 1]:
+                        hi -= 1
+                elif s < need:
+                    lo += 1
+                else:
+                    hi -= 1
+    return out

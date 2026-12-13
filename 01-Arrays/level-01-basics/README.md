@@ -14,6 +14,11 @@
 3. `03_check_sorted.py` — Return True if non-decreasing
 4. `04_remove_duplicates_sorted.py` — In-place, return new length
 5. `05_rotate_array.py` — Rotate right by k steps, in-place
+6. `06_contains_duplicate.py` — Hashset lookup
+7. `07_single_number.py` — XOR trick, O(1) space
+8. `08_missing_number.py` — Gauss sum or XOR
+9. `09_plus_one.py` — Digit-by-digit carry
+10. `10_second_largest.py` — Two running trackers; watch the "distinct" clause
 
 ## Pattern learned
 **Single-pass stateful iteration + in-place two-pointer swaps.** Everything from here builds on these.
