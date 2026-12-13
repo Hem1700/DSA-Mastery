@@ -25,8 +25,13 @@ from typing import List
 
 
 def plus_one(digits: List[int]) -> List[int]:
-    # Your code here
-    pass
+    num = int("".join(map(str, digits)))
+    num += 1
+    new_list = list(map(int, str(num))) 
+    return new_list
+    
+
+
 
 
 if __name__ == "__main__":
