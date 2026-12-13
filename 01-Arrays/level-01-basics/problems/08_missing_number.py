@@ -25,9 +25,21 @@ from typing import List
 
 
 def missing_number(nums: List[int]) -> int:
-    # Your code here
-    pass
+    nums = sorted(nums)
+    n = len(nums)
+    low , high = 0 , n 
+    while low < high:
+        mid = (low+high)//2
+        if nums[mid] != mid:
+            high = mid
+        else:
+            low = mid+1
+    return low
 
+        
+
+
+    
 
 if __name__ == "__main__":
     assert missing_number([3, 0, 1]) == 2
