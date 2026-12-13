@@ -29,8 +29,14 @@ from typing import List
 
 
 def second_largest(nums: List[int]) -> int:
-    # Your code here
-    pass
+    nums = sorted(nums, reverse = True)
+    n = len(nums)
+    largest_number = nums[0]
+    for i in range(n):
+        if nums[i] < largest_number:
+            return nums[i]
+    return -1
+    
 
 
 if __name__ == "__main__":
