@@ -26,8 +26,19 @@ from typing import List
 
 
 def max_area(heights: List[int]) -> int:
-    # Your code here
-    pass
+    n = len(heights)
+    res = 0
+    left = 0
+    right = n-1
+    while left < right:
+        area = (right-left) * min(heights[left], heights[right])
+        res = max(res, area)
+        if heights[left] < heights[right]:
+            left+=1
+        else:
+            right -=1
+    return res
+
 
 
 if __name__ == "__main__":
