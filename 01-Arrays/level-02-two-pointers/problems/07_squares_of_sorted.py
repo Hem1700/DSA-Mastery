@@ -27,8 +27,28 @@ from typing import List
 
 
 def sorted_squares(nums: List[int]) -> List[int]:
-    # Your code here
-    pass
+    # squared = [x **2 for x in nums]
+    # nums = sorted(squared)
+    # return nums
+    # The above results time complexity is O(nlogn)
+    # Below will use two pointers and time complexity is O(n)
+    m = len(nums)
+    result = [0] * m
+    i = 0
+    j = m-1
+    k = m-1
+    while i <= j :
+        if nums[i]**2 > nums [j] **2:
+            result[k] = nums[i]**2
+            i+=1
+        else:
+            result[k] = nums[j]**2
+            j-=1
+        k-=1
+
+    return result
+
+
 
 
 if __name__ == "__main__":
