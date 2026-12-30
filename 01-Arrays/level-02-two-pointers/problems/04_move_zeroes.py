@@ -27,8 +27,11 @@ from typing import List
 
 
 def move_zeroes(nums: List[int]) -> None:
-    # Your code here (modify in place)
-    pass
+    writer = 0
+    for reader in range(len(nums)):
+        if nums[reader] != 0:
+            nums[writer], nums[reader] = nums[reader], nums[writer]
+            writer += 1
 
 
 if __name__ == "__main__":
