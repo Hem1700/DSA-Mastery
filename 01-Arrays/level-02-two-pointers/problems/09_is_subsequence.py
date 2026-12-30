@@ -28,8 +28,18 @@ Follow-up: What if you are asked to test MANY s values against the same t?
 
 
 def is_subsequence(s: str, t: str) -> bool:
-    # Your code here
-    pass
+    i  =0
+    s_len = len(s)
+    for c in t:
+        if i < s_len and c == s[i]:
+            i +=1
+    if i == s_len:
+        return True
+    else:
+        return False
+
+        
+        
 
 
 if __name__ == "__main__":
